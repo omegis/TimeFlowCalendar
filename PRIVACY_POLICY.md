@@ -77,7 +77,7 @@ We may update this Privacy Policy from time to time. Any changes will be reflect
 
 If you have any questions or concerns about this Privacy Policy, please contact us at:
 
-**Email:** wiprivacy@gmail.com
+**Email:** wiprivacy AT gmail DOT com
 
 You can also open an issue on our [GitHub page](https://github.com/omegis/TimeFlowCalendar/issues).
 

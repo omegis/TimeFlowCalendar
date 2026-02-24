@@ -38,7 +38,7 @@ Found a bug or have a feature request? Please open an issue:
 
 [Open an Issue](https://github.com/omegis/TimeFlowCalendar/issues)
 
-You can also reach us by email at **wiprivacy@gmail.com**.
+You can also reach us by email at **wiprivacy AT gmail DOT com**.
 
 ## License
 
